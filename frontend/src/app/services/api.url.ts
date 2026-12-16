@@ -1,4 +1,4 @@
-export const API_URL = 'https://api-frota-gestor.portfoliostudio.cfd/';
+export const API_URL = 'https://gestor-frota.gruposae.com.br/';
 // export const API_URL = 'http://localhost:3001';
 export const VERSION = '1.2.1'
 
